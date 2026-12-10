@@ -1,0 +1,17 @@
+<h2>Ändra uppgift</h2>
+
+<form action="/todos/<%= @todo['id'] %>/update" method="post">
+  <label>
+    Namn
+    <input type="text" name="ToDO_name" value="<%= @todo['name'] %>" required>
+  </label>
+
+  <label>
+    Beskrivning
+    <input type="text" name="ToDO_description" value="<%= @todo['description'] %>">
+  </label>
+
+  <input type="submit" value="Spara">
+</form>
+
+<a href="/todos/<%= @todo['id'] %>">Tillbaka</a>

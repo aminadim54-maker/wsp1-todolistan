@@ -1,7 +1,15 @@
 body {
-  font-family: sans-serif;
-  color: #666;
-  background-color: #f1f1f1;
-  font-size: x-large;
-  margin: 1em;
+  margin: 32px 16px;
+  background: #f7f3e8;
+  color: #302b22;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 550px;
+  margin: auto;
+}
+
+a {
+  color: #36573d;
 }

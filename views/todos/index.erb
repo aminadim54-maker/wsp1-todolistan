@@ -1,1 +1,15 @@
-<img src="/img/glhf.png">
+<h2>ToDo-lista</h2>
+
+<a href="/todos/new">Ny uppgift</a>
+
+<ul>
+  <% @todos.each do |todo| %>
+    <li>
+      <a href="/todos/<%= todo['id'] %>"><%= todo['name'] %></a>
+
+      <form action="/todos/<%= todo['id'] %>/delete" method="post">
+        <input type="submit" value="Ta bort">
+      </form>
+    </li>
+  <% end %>
+</ul>
